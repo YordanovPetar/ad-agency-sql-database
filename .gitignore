@@ -1,0 +1,14 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# SQL Server database artifacts & backups
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.log
